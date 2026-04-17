@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Fresh Cart
 
-## Getting Started
+Fresh Cart is a modern e-commerce frontend built with Next.js. It includes product browsing, category filters, shopping cart integration, wishlist support, user account pages, and a checkout flow.
 
-First, run the development server:
+## What’s included
+
+- Next.js 16 with server and client components
+- Redux Toolkit for cart, checkout, and wishlist state
+- NextAuth for authentication routes and session handling
+- Tailwind CSS and shadcn/ui for layout and components
+- React Hook Form and Zod for form validation
+- Swiper-based slider and product card components
+
+## Project structure
+
+- `src/app/` – main app routes and page components
+- `src/components/` – reusable UI components and storefront sections
+- `Redux/` – Redux slices, store, and hooks
+- `public/` – static assets and images
+- `NextAuth/` – authentication configuration
+
+## Setup
+
+1. Install dependencies
+
+```bash
+npm install
+```
+
+2. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+3. Open the app
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Visit `http://localhost:3000` in your browser.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Available scripts
 
-## Learn More
+- `npm run dev` – start development server
+- `npm run build` – build production app
+- `npm run start` – run production build
+- `npm run lint` – run ESLint
 
-To learn more about Next.js, take a look at the following resources:
+## Notes
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Use `src/app/page.tsx` to adjust the homepage layout and featured sections.
+- The app is styled with Tailwind CSS and uses shadcn/ui utility components.
+- Authentication and account pages are available under `/auth` and `/account`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deployment
 
-## Deploy on Vercel
+This app can be deployed to any platform that supports Next.js. Vercel is a good option for zero-configuration deployment.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+If you want to deploy manually:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run build
+npm run start
+```
+
+
